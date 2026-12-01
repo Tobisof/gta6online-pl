@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.canvas{width:1280px;height:720px}
+.sea{top:520px}
+.logo{left:40px;top:70px;align-items:flex-start}
+.logo .script{font-size:110px;margin-bottom:-6px;margin-left:10px;position:relative;z-index:1}
+.logo .block{font-size:220px}
+/* Tytuł odcinka: zmień tekst poniżej */
+.headline{position:absolute;left:60px;bottom:56px;font-family:'Teko',sans-serif;font-weight:700;font-size:96px;line-height:.8;
+  color:var(--white);background:var(--pink);padding:14px 28px 0;transform:rotate(-3deg);box-shadow:10px 10px 0 var(--night)}
+</style></head><body>
+<script src="parts.js"></script>
+<div class="canvas">
+  <div class="sky"></div><div class="sea"></div>
+  <svg class="layer" style="left:760px;top:150px;width:420px;height:420px"><use href="#sun"/></svg>
+  <svg class="layer" style="left:1060px;top:90px;width:260px;height:440px;transform:scaleX(-1)"><use href="#palm"/></svg>
+  <svg class="layer" style="left:560px;top:300px;width:440px;height:230px"><use href="#smoke"/></svg>
+  <svg class="layer" style="left:700px;top:400px;width:540px;height:183px;transform:rotate(-5deg)"><use href="#car"/></svg>
+  <div class="logo"><div class="script">Wielki</div><div class="block">SUNG</div></div>
+  <div class="headline">NOWY ODCINEK</div>
+</div></body></html>

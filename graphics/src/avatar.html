@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+/* 800x800; YouTube przycina do koła */
+.canvas{width:800px;height:800px}
+.sea{top:560px}
+.ws{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-family:'Teko',sans-serif;font-weight:700;font-size:120px;
+  line-height:1;color:var(--white);letter-spacing:.08em;text-shadow:0 5px 0 var(--night),0 0 24px rgba(255,45,138,.9)}
+</style></head><body>
+<script src="parts.js"></script>
+<div class="canvas">
+  <div class="sky"></div><div class="sea"></div>
+  <svg class="layer" style="left:150px;top:150px;width:500px;height:500px"><use href="#sun"/></svg>
+  <svg class="layer" style="left:40px;top:180px;width:220px;height:400px"><use href="#palm"/></svg>
+  <svg class="layer" style="left:560px;top:200px;width:200px;height:380px;transform:scaleX(-1)"><use href="#palm"/></svg>
+  <svg class="layer" style="left:255px;top:120px;width:290px;height:362px;transform:rotate(-6deg)"><use href="#mask"/></svg>
+  <div class="ws">WS</div>
+</div></body></html>

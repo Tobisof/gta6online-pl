@@ -1,0 +1,26 @@
+/* Styl grafik WielkiSung: zachód słońca, neon, drift. */
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@600;700&family=Yellowtail&family=Rajdhani:wght@700&display=swap');
+:root{
+  --night:#12031f; --purple:#3a0c63; --magenta:#c3157a; --pink:#ff2d8a;
+  --orange:#ff7a2f; --sun:#ffc94a; --teal:#1fe0d0; --white:#fff6f0;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--night);overflow:hidden}
+.canvas{position:relative;overflow:hidden}
+.sky{position:absolute;inset:0;background:linear-gradient(180deg,
+  #12031f 0%, #2a0750 22%, #6a0f6e 42%, #c3157a 58%, #ff5a4a 70%, #ff9a3d 80%, #ffc94a 88%)}
+.sea{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,#3a0c63 0%,#12031f 100%)}
+.sea::before{content:'';position:absolute;inset:0;opacity:.55;
+  background:repeating-linear-gradient(180deg,rgba(255,45,138,.55) 0 3px,transparent 3px 22px)}
+svg.layer{position:absolute;overflow:visible}
+.logo{position:absolute;display:flex;flex-direction:column;align-items:center;line-height:.8;transform:rotate(-6deg)}
+.logo .script{font-family:'Yellowtail',cursive;color:var(--white);
+  text-shadow:0 0 18px rgba(255,45,138,.9),0 0 40px rgba(255,45,138,.6)}
+.logo .block{font-family:'Teko',sans-serif;font-weight:700;letter-spacing:.04em;
+  background:linear-gradient(180deg,#fff2a8 0%,var(--sun) 30%,var(--orange) 60%,var(--pink) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 0 var(--night)) drop-shadow(0 0 30px rgba(255,122,47,.55))}
+/* Ciemny obrys napisów, żeby były czytelne na tle słońca */
+.logo .script{-webkit-text-stroke:10px var(--night);paint-order:stroke fill}
+.logo .block{filter:drop-shadow(4px 0 0 var(--night)) drop-shadow(-4px 0 0 var(--night)) drop-shadow(0 -4px 0 var(--night))
+  drop-shadow(0 10px 0 var(--night)) drop-shadow(0 0 30px rgba(255,122,47,.5))}
